@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="no">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bestill dronetjeneste | Bergen droneservice</title>
+  <meta
+    name="description"
+    content="Send forespørsel om dronebaserte tjenester fra Bergen droneservice."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="./index.html" aria-label="Bergen droneservice">
+        <img class="brand-logo" src="./assets/logo.png" alt="Bergen droneservice logo" />
+        <span class="brand-text">
+          <strong>Bergen droneservice</strong>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Hovedmeny">
+        <a href="./index.html#tjenester">Tjenester</a>
+        <a href="./index.html#prosjekter">Prosjekter</a>
+        <a href="./index.html#om-oss">Om oss</a>
+        <a href="./bestill.html" aria-current="page">Bestill</a>
+      </nav>
+
+      <a class="button button-primary header-cta" href="./bestill.html">Bestill dronetjeneste</a>
+    </header>
+
+    <main>
+      <section class="booking-page">
+        <div class="booking-page-header">
+          <p class="eyebrow">Bestill dronetjeneste</p>
+          <h1>Send forespørsel</h1>
+          <p class="booking-intro">
+            Fyll ut skjemaet under, så tar Bergen droneservice kontakt for å følge opp oppdraget.
+          </p>
+        </div>
+
+        <form class="booking-form booking-form-standalone">
+          <div class="form-grid">
+            <label>
+              <span>Navn</span>
+              <input type="text" name="name" placeholder="Ditt navn" />
+            </label>
+            <label>
+              <span>Firma</span>
+              <input type="text" name="company" placeholder="Firmanavn" />
+            </label>
+            <label>
+              <span>E-post</span>
+              <input type="email" name="email" placeholder="navn@epost.no" />
+            </label>
+            <label>
+              <span>Telefon</span>
+              <input type="tel" name="phone" placeholder="+47 000 00 000" />
+            </label>
+            <label class="full-width">
+              <span>Adresse eller lokasjon</span>
+              <input type="text" name="location" placeholder="Hvor skal oppdraget gjennomføres?" />
+            </label>
+            <label>
+              <span>Type oppdrag</span>
+              <select name="service">
+                <option value="">Velg tjeneste</option>
+                <option>Takinspeksjon</option>
+                <option>Fasadeinspeksjon</option>
+                <option>Områdebilder</option>
+                <option>Filming av eiendom</option>
+                <option>Progresjonsbilder av byggeprosjekt</option>
+                <option>Skreddersydd droneoppdrag</option>
+              </select>
+            </label>
+            <label>
+              <span>Ønsket tidspunkt</span>
+              <input type="text" name="date" placeholder="For eksempel uke 20 eller bestemt dato" />
+            </label>
+            <label class="full-width">
+              <span>Beskrivelse av oppdraget</span>
+              <textarea name="message" rows="7" placeholder="Fortell kort hva du ønsker dokumentert eller filmet."></textarea>
+            </label>
+          </div>
+
+          <button class="button button-primary" type="submit">Send forespørsel</button>
+        </form>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
